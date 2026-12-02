@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: nontonyuk
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: CI_ENVIRONMENT
+        value: production
+      - key: app.baseURL
+        sync: false
+      - key: app.indexPage
+        value: ""
+      - key: app.appTimezone
+        value: Asia/Jakarta
+      - key: database.default.hostname
+        sync: false
+      - key: database.default.database
+        value: postgres
+      - key: database.default.username
+        sync: false
+      - key: database.default.password
+        sync: false
+      - key: database.default.DBDriver
+        value: Postgre
+      - key: database.default.port
+        value: "6543"
+      - key: database.default.sslmode
+        value: require
+      - key: database.default.schema
+        value: public
+      - key: database.default.charset
+        value: utf8
+      - key: database.default.DBDebug
+        value: "false"
